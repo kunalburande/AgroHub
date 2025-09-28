@@ -1,0 +1,123 @@
+<div class="fade-in">
+    <!-- Header -->
+    <div class="flex items-center mb-6">
+        <button onclick="router.navigate('farmer-home')" class="mr-3 w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100">
+            <span class="text-lg">←</span>
+        </button>
+        <h1 class="text-2xl font-bold text-gray-800">Notifications</h1>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="flex space-x-2 mb-6 overflow-x-auto">
+        <button class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            All
+        </button>
+        <button class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            Price Alerts
+        </button>
+        <button class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            Quality Checks
+        </button>
+        <button class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            Sell Offers
+        </button>
+    </div>
+
+    <!-- Notifications List -->
+    <div class="space-y-3">
+        <!-- Unread Notification -->
+        <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+            <div class="flex justify-between items-start mb-2">
+                <div class="flex items-center space-x-2">
+                    <div class="w-3 h-3 bg-blue-500 rounded-full"></div>
+                    <span class="font-semibold text-blue-800">Price Alert</span>
+                </div>
+                <span class="text-xs text-gray-500">2 hours ago</span>
+            </div>
+            <h3 class="font-bold text-lg mb-1">Wheat Price Increased</h3>
+            <p class="text-gray-700 mb-3">
+                Current wheat price reached ₹2200 per quintal at Green Valley Cold Storage. 
+                Consider selling your stored produce to maximize profit.
+            </p>
+            <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-600">📍 Green Valley Storage, Ludhiana</span>
+                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <!-- Unread Notification -->
+        <div class="bg-green-50 border border-green-200 rounded-xl p-4">
+            <div class="flex justify-between items-start mb-2">
+                <div class="flex items-center space-x-2">
+                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                    <span class="font-semibold text-green-800">Quality Check</span>
+                </div>
+                <span class="text-xs text-gray-500">1 day ago</span>
+            </div>
+            <h3 class="font-bold text-lg mb-1">Quality Inspection Completed</h3>
+            <p class="text-gray-700 mb-3">
+                Your wheat stock quality maintained at 95%. No moisture issues or pest infestation detected. 
+                Storage conditions are optimal.
+            </p>
+            <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-600">📍 Punjab Agro Storage, Amritsar</span>
+                <button class="bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                    View Report
+                </button>
+            </div>
+        </div>
+
+        <!-- Read Notification -->
+        <div class="bg-white border border-gray-200 rounded-xl p-4 opacity-75">
+            <div class="flex justify-between items-start mb-2">
+                <div class="flex items-center space-x-2">
+                    <div class="w-3 h-3 bg-gray-400 rounded-full"></div>
+                    <span class="font-semibold text-gray-800">Sell Offer</span>
+                </div>
+                <span class="text-xs text-gray-500">2 days ago</span>
+            </div>
+            <h3 class="font-bold text-lg mb-1">Buyer Offer Received</h3>
+            <p class="text-gray-700 mb-3">
+                Local flour mill is offering ₹2150 per quintal for your wheat stock. 
+                This offer expires in 24 hours. Contact storage manager for details.
+            </p>
+            <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-600">📍 Haryana Food Storage, Karnal</span>
+                <div class="flex space-x-2">
+                    <button class="border border-gray-300 text-gray-700 px-3 py-1 rounded text-sm font-semibold">
+                        Decline
+                    </button>
+                    <button class="bg-green-600 text-white px-3 py-1 rounded text-sm font-semibold">
+                        Accept
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Older Notifications -->
+        <div class="bg-white border border-gray-200 rounded-xl p-4 opacity-60">
+            <div class="flex justify-between items-start mb-2">
+                <span class="font-semibold text-gray-800">Storage Payment Due</span>
+                <span class="text-xs text-gray-500">1 week ago</span>
+            </div>
+            <p class="text-gray-700">Monthly storage payment of ₹15,000 due for wheat stock.</p>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-xl p-4 opacity-60">
+            <div class="flex justify-between items-start mb-2">
+                <span class="font-semibold text-gray-800">New Storage Feature</span>
+                <span class="text-xs text-gray-500">2 weeks ago</span>
+            </div>
+            <p class="text-gray-700">Now track your storage temperature remotely in the app.</p>
+        </div>
+    </div>
+
+    <!-- Mark All as Read -->
+    <div class="fixed bottom-20 left-1/2 transform -translate-x-1/2">
+        <button class="bg-green-600 text-white px-6 py-3 rounded-full font-semibold shadow-lg">
+            Mark All as Read
+        </button>
+    </div>
+</div>

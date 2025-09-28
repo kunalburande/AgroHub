@@ -1,0 +1,72 @@
+<div class="max-w-md mx-auto">
+    <!-- Language Selector -->
+    <div class="flex justify-end mb-6">
+        <select class="text-sm border rounded-lg px-3 py-1">
+            <option>English</option>
+            <option>हिंदी</option>
+            <option>தமிழ்</option>
+        </select>
+    </div>
+
+    <div class="text-center mb-8">
+        <h2 class="text-2xl font-bold text-gray-800">Welcome to AgroHub</h2>
+        <p class="text-gray-600 mt-2">India's Agricultural Marketplace</p>
+    </div>
+
+    <form id="loginForm" class="space-y-4">
+        <!-- User Type Selection -->
+        <div class="grid grid-cols-2 gap-4 mb-6">
+            <button type="button" class="user-type-btn border-2 border-green-500 bg-green-50 text-green-700 py-3 rounded-lg font-medium">
+                👨‍🌾 Farmer
+            </button>
+            <button type="button" class="user-type-btn border-2 border-gray-200 py-3 rounded-lg font-medium">
+                🛒 Consumer
+            </button>
+        </div>
+
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+            <input type="tel" placeholder="+91 98765 43210" 
+                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500">
+        </div>
+
+        <button type="submit" 
+                class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition duration-200">
+            Send OTP
+        </button>
+    </form>
+
+    <div class="mt-6 text-center">
+        <p class="text-gray-600">New to AgroHub? 
+            <button onclick="router.navigate('register')" class="text-green-600 font-semibold">Create Account</button>
+        </p>
+    </div>
+
+    <!-- Sample Indian Agricultural Stats -->
+    <div class="mt-8 bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+        <h3 class="font-semibold text-yellow-800 mb-2">🌾 Connecting Indian Farmers</h3>
+        <p class="text-sm text-yellow-700">Join 50,000+ farmers across Tamil Nadu, Punjab, and Maharashtra</p>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // User type selection
+        document.querySelectorAll('.user-type-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.user-type-btn').forEach(b => {
+                    b.classList.remove('border-green-500', 'bg-green-50', 'text-green-700');
+                    b.classList.add('border-gray-200');
+                });
+                this.classList.add('border-green-500', 'bg-green-50', 'text-green-700');
+                this.classList.remove('border-gray-200');
+            });
+        });
+
+        // Form submission
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            router.navigate('otp-verify');
+        });
+    });
+</script>

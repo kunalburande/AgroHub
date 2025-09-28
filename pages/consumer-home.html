@@ -1,0 +1,135 @@
+<div class="fade-in">
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-6">
+        <div>
+            <h1 class="text-2xl font-bold text-gray-800">Consumer Home</h1>
+            <p class="text-gray-600">Fresh from storage facilities 🛒</p>
+        </div>
+        <div class="flex items-center space-x-3">
+            <button onclick="router.navigate('notification-center')" class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                <span class="text-lg">🔔</span>
+            </button>
+            <button onclick="router.navigate('profile')" class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                <span class="text-lg">👤</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="mb-6">
+        <div class="relative">
+            <input type="text" placeholder="Search wheat, rice, maize, jowar..." 
+                   class="w-full px-4 py-3 pl-10 border border-gray-300 rounded-xl focus:ring-2 focus:ring-green-500">
+            <span class="absolute left-3 top-3 text-gray-400">🔍</span>
+        </div>
+    </div>
+
+    <!-- Quick Search Categories -->
+    <div class="mb-6">
+        <h2 class="font-semibold mb-3">Quick Search</h2>
+        <div class="grid grid-cols-4 gap-3">
+            <button class="bg-white border border-green-500 p-3 rounded-xl text-center hover:bg-green-50">
+                <div class="text-2xl mb-1">🌾</div>
+                <div class="text-xs font-semibold text-green-700">Wheat</div>
+            </button>
+            <button class="bg-white border border-gray-300 p-3 rounded-xl text-center hover:bg-gray-50">
+                <div class="text-2xl mb-1">🍚</div>
+                <div class="text-xs font-semibold">Rice</div>
+            </button>
+            <button class="bg-white border border-gray-300 p-3 rounded-xl text-center hover:bg-gray-50">
+                <div class="text-2xl mb-1">🌽</div>
+                <div class="text-xs font-semibold">Maize</div>
+            </button>
+            <button class="bg-white border border-gray-300 p-3 rounded-xl text-center hover:bg-gray-50">
+                <div class="text-2xl mb-1">⚪</div>
+                <div class="text-xs font-semibold">Jowar</div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Featured Storage Facilities -->
+    <div class="mb-6">
+        <div class="flex justify-between items-center mb-3">
+            <h2 class="font-semibold">Featured Storage Facilities</h2>
+            <button class="text-green-600 text-sm font-semibold">View All</button>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+            <div class="bg-gradient-to-br from-green-500 to-green-600 text-white p-4 rounded-xl">
+                <div class="text-sm mb-1">🏪</div>
+                <div class="font-semibold">Green Valley</div>
+                <div class="text-xs opacity-90">Ludhiana</div>
+            </div>
+            <div class="bg-gradient-to-br from-blue-500 to-blue-600 text-white p-4 rounded-xl">
+                <div class="text-sm mb-1">🏪</div>
+                <div class="font-semibold">Punjab Agro</div>
+                <div class="text-xs opacity-90">Amritsar</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Available Grains from Storage -->
+    <div class="mb-6">
+        <div class="flex justify-between items-center mb-3">
+            <h2 class="font-semibold">Available from Storage</h2>
+            <button onclick="router.navigate('consumer-products')" class="text-green-600 text-sm font-semibold">View All</button>
+        </div>
+        <div class="space-y-3">
+            <div class="bg-white rounded-xl border p-3 flex items-center space-x-3">
+                <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center">
+                    <span class="text-xl">🌾</span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-semibold">Premium Wheat</h3>
+                    <p class="text-sm text-gray-600">Green Valley Storage • Ludhiana</p>
+                </div>
+                <div class="text-right">
+                    <p class="font-bold text-green-600">₹2,200/qt</p>
+                    <p class="text-xs text-gray-600">50 tons available</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border p-3 flex items-center space-x-3">
+                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center">
+                    <span class="text-xl">🍚</span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-semibold">Basmati Rice</h3>
+                    <p class="text-sm text-gray-600">Punjab Agro Storage • Amritsar</p>
+                </div>
+                <div class="text-right">
+                    <p class="font-bold text-green-600">₹4,500/qt</p>
+                    <p class="text-xs text-gray-600">30 tons available</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border p-3 flex items-center space-x-3">
+                <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
+                    <span class="text-xl">🌽</span>
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-semibold">Quality Maize</h3>
+                    <p class="text-sm text-gray-600">Haryana Food Storage • Karnal</p>
+                </div>
+                <div class="text-right">
+                    <p class="font-bold text-green-600">₹1,800/qt</p>
+                    <p class="text-xs text-gray-600">20 tons available</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-2 gap-4">
+        <button onclick="router.navigate('order-history')" class="bg-white border-2 border-green-500 p-4 rounded-xl text-center hover:bg-green-50">
+            <div class="text-2xl mb-2">📋</div>
+            <div class="font-semibold text-green-700">My Orders</div>
+            <div class="text-xs text-gray-600">Track orders</div>
+        </button>
+        
+        <button class="bg-white border-2 border-purple-500 p-4 rounded-xl text-center hover:bg-purple-50">
+            <div class="text-2xl mb-2">⭐</div>
+            <div class="font-semibold text-purple-700">Saved Items</div>
+            <div class="text-xs text-gray-600">Favorites</div>
+        </button>
+    </div>
+</div>
