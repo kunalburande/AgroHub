@@ -1,7 +1,7 @@
 /* Additional styles for new pages */
-.status-stored { background: #d1fae5; color: #065f46; }
-.status-pending { background: #fef3c7; color: #92400e; }
-.status-completed { background: #dbeafe; color: #1e40af; }
+.status-stored { background: #F5DEB3; color: #8B4513; }
+.status-pending { background: #FFE4B5; color: #8B4513; }
+.status-completed { background: #F0E68C; color: #228B22; }
 
 .storage-card, .notification-card {
     transition: transform 0.2s ease, box-shadow 0.2s ease;

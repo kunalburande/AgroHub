@@ -5,7 +5,7 @@
             <h1 class="text-2xl font-bold text-gray-800">Marketplace</h1>
             <p class="text-gray-600">Fresh from Indian farms</p>
         </div>
-        <button onclick="router.navigate('profile')" class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+        <button onclick="router.navigate('profile')" class="w-10 h-10 bg-[#F5DEB3] rounded-full flex items-center justify-center hover:bg-[#FFE4B5]">
             <span class="text-lg">👤</span>
         </button>
     </div>
@@ -22,16 +22,16 @@
     <!-- Categories -->
     <div class="mb-6">
         <div class="flex space-x-3 overflow-x-auto pb-2">
-            <button class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            <button class="bg-[#8B4513] text-white px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-[#6B3410]">
                 All Products
             </button>
-            <button class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            <button class="bg-[#FFF8DC] border border-[#8B4513] text-[#8B4513] px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-[#F5DEB3]">
                 🥦 Vegetables
             </button>
-            <button class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            <button class="bg-[#FFF8DC] border border-[#8B4513] text-[#8B4513] px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-[#F5DEB3]">
                 🍎 Fruits
             </button>
-            <button class="bg-white border border-gray-300 px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap">
+            <button class="bg-[#FFF8DC] border border-[#8B4513] text-[#8B4513] px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap hover:bg-[#F5DEB3]">
                 🌾 Grains
             </button>
         </div>
@@ -40,12 +40,11 @@
     <!-- Products Grid -->
     <div class="grid grid-cols-2 gap-4">
         <div class="product-card bg-white rounded-lg border overflow-hidden" onclick="router.navigate('product-detail')">
-            <div class="h-32 bg-green-100 flex items-center justify-center">
-                <span class="text-4xl">🍅</span>
+            <div class="h-32 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1524593166156-312f362cada0?auto=format&fit=crop&w=300&q=80')">
             </div>
             <div class="p-3">
                 <h3 class="font-semibold text-sm mb-1">Organic Tomatoes</h3>
-                <p class="text-green-600 font-bold mb-1">₹40/kg</p>
+                <p class="text-[#8B4513] font-bold mb-1">₹40/kg</p>
                 <div class="flex items-center justify-between">
                     <span class="text-xs text-gray-500">Punjab</span>
                     <div class="flex items-center">
@@ -57,12 +56,11 @@
         </div>
 
         <div class="product-card bg-white rounded-lg border overflow-hidden" onclick="router.navigate('product-detail')">
-            <div class="h-32 bg-yellow-100 flex items-center justify-center">
-                <span class="text-4xl">🌾</span>
+            <div class="h-32 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=300&q=80')">
             </div>
             <div class="p-3">
                 <h3 class="font-semibold text-sm mb-1">Basmati Rice</h3>
-                <p class="text-green-600 font-bold mb-1">₹80/kg</p>
+                <p class="text-[#8B4513] font-bold mb-1">₹80/kg</p>
                 <div class="flex items-center justify-between">
                     <span class="text-xs text-gray-500">Haryana</span>
                     <div class="flex items-center">
@@ -74,12 +72,11 @@
         </div>
 
         <div class="product-card bg-white rounded-lg border overflow-hidden" onclick="router.navigate('product-detail')">
-            <div class="h-32 bg-blue-100 flex items-center justify-center">
-                <span class="text-4xl">🥔</span>
+            <div class="h-32 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=300&q=80')">
             </div>
             <div class="p-3">
                 <h3 class="font-semibold text-sm mb-1">Fresh Potatoes</h3>
-                <p class="text-green-600 font-bold mb-1">₹25/kg</p>
+                <p class="text-[#8B4513] font-bold mb-1">₹25/kg</p>
                 <div class="flex items-center justify-between">
                     <span class="text-xs text-gray-500">Uttar Pradesh</span>
                     <div class="flex items-center">
@@ -91,12 +88,11 @@
         </div>
 
         <div class="product-card bg-white rounded-lg border overflow-hidden" onclick="router.navigate('product-detail')">
-            <div class="h-32 bg-orange-100 flex items-center justify-center">
-                <span class="text-4xl">🥭</span>
+            <div class="h-32 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=300&q=80')">
             </div>
             <div class="p-3">
                 <h3 class="font-semibold text-sm mb-1">Alphonso Mangoes</h3>
-                <p class="text-green-600 font-bold mb-1">₹120/dozen</p>
+                <p class="text-[#8B4513] font-bold mb-1">₹120/dozen</p>
                 <div class="flex items-center justify-between">
                     <span class="text-xs text-gray-500">Maharashtra</span>
                     <div class="flex items-center">
@@ -110,7 +106,7 @@
 
     <!-- Load More -->
     <div class="text-center mt-6">
-        <button class="border border-green-600 text-green-600 px-6 py-2 rounded-lg font-semibold">
+        <button class="border border-[#8B4513] text-[#8B4513] px-6 py-2 rounded-lg font-semibold hover:bg-[#F5DEB3]">
             Load More Products
         </button>
     </div>
